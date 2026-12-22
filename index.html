@@ -11,7 +11,7 @@
 </head>
 <body>
   <header>
-    <img src="images/profile.jpeg" alt="my photo" class="profile-pic">
+    <img src="images/profile.jpeg" alt="Kornelia Zarebinska" class="profile-pic">
     <h1>Kornelia Zarebinska</h1>
     <p>ICT Student | Network Infrastructure | Cybersecurity Enthusiast</p>
     <nav>
@@ -49,11 +49,11 @@
 </div>
 <div class="portfolio-links">
   <a href="https://docs.google.com/document/d/1FA9nCd-uJ3AwYtTV0445wiZQ7cu55ZLM/edit?usp=sharing&ouid=104732211529850407984&rtpof=true&sd=true" target="_blank">
-    <img src="images/portfolio.png" alt="GitHub">
+    <img src="images/portfolio.png" alt="Portfolio report">
     <span>Portfolio Report – Semester 2</span>
   </a>
   <a href="https://docs.google.com/document/d/1EUOxYhAQ9zm5klBdwKlSu9mRc5DRWyWw/edit?usp=sharing&ouid=104732211529850407984&rtpof=true&sd=true" target="_blank">
-    <img src="images/portfolio.png" alt="GitHub">
+    <img src="images/portfolio.png" alt="Portfolio report">
     <span>Portfolio Report – Semester 3</span>
   </a>
 </div>
@@ -66,7 +66,7 @@
   <section id="Certificates">
     <h2>Certificates</h2>
     <div class="project-card">
-      <h3>INF.02</h3>
+      <h3>INF.02: Computer Systems, Peripherals and Local Networks (Polish state exam)</h3>
       <p>Completed: September 2021</p>
     </div>
     <div class="project-card">
@@ -74,18 +74,18 @@
       <p>Completed: July 2025</p>
     </div>
     <div class="project-card">
-      <h3>CompTia CCNA</h3>
-      <p>Planned: July 2027</p>
+      <h3>Cisco CCNA</h3>
+      <p>In preparation, exam planned: July 2027</p>
     </div>
 </section>
   
     <section id="projects">
     <h2>Projects</h2>
     <div class="project-card">
-      <h3>Dropbox-like System on AWS</h3>
+      <h3>Dropbox-like System on AWS (School Project)</h3>
       <p><strong>Goal:</strong> Create a cloud-based file sharing system, similar to Dropbox, using AWS services. Focus was on security, scalability, and keeping costs under control.</p>
 
-      <p><strong>My Role:</strong> I was responsible for planning the network and making diagrams, writing half of the Lambda functions in Python, setting up system monitoring with Grafana/Prometheus, and doing cost analysis. I worked in a group of 3 other students, using agile (daily scrums, Jira, rotating scrum master role).</p>
+      <p><strong>My Role:</strong> I was responsible for planning the network and making diagrams, writing half of the Lambda functions in Python, setting up system monitoring with Grafana/Prometheus, and doing cost analysis. I worked with 3 other students, using Agile (daily scrums, Jira, rotating scrum master role).</p>
 
       <p><strong>Technologies:</strong> AWS (S3, Lambda, DynamoDB, Cognito, Route 53, API Gateway, CloudFront, EC2, ACM), Terraform, Ansible, Python, Prometheus, Grafana, Jira.</p>
 
@@ -133,11 +133,11 @@ from boto3.dynamodb.conditions import Attr
 dynamodb = boto3.resource('dynamodb')
 cognito = boto3.client('cognito-idp')
 
-USER_POOL_ID = 'eu-central-1_IEHwWyoEo'
+USER_POOL_ID = 'YOUR_USER_POOL_ID'
 USER_TABLE = dynamodb.Table('K-UserQuotaTable')
 ORG_TABLE = dynamodb.Table('K-OrgQuotaTable')
 
-# cors added by Paul
+# CORS headers (added by a teammate)
 cors_headers = {
     "Access-Control-Allow-Origin": "*"
 }
@@ -310,7 +310,7 @@ def lambda_handler(event, context):
 </div>
 </div>
 <div class="project-card">
-  <h3>Café Network & Security Project</h3>
+  <h3>Café Network &amp; Security (School Project)</h3>
   <p><strong>Goal:</strong> Build a secure and simple IT setup for a café.  
   Customers should have their own Wi-Fi, employees a safe subnet, and a small server running an ordering web app.  
   The idea was to improve customer service, reduce cashier load, and separate public and private systems.</p>
@@ -373,11 +373,9 @@ def lambda_handler(event, context):
   </section>
 
   <footer>
-    <p>© 2025 Kornelia Zarebinska | Portfolio</p>
+    <p>© 2026 Kornelia Zarebinska | Portfolio</p>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
-
-
